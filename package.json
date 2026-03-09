@@ -1,0 +1,12 @@
+{
+  "name": "eve-mobility-middleware",
+  "version": "1.0.0",
+  "description": "HTTP middleware for eve mobility SIM800L → Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
